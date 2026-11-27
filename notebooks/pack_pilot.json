@@ -1,0 +1,64 @@
+{
+ "m05": {
+  "bands": {
+   "arith": [
+    1,
+    1
+   ],
+   "track": [
+    1,
+    1
+   ],
+   "caesar": [
+    1,
+    1
+   ],
+   "logic": [
+    1,
+    1
+   ],
+   "gridwalk": [
+    1,
+    1
+   ],
+   "counting": [
+    1,
+    1
+   ],
+   "bitops": [
+    1,
+    1
+   ],
+   "setops": [
+    2,
+    2
+   ]
+  },
+  "usable": {
+   "arith": true,
+   "track": false,
+   "caesar": false,
+   "logic": false,
+   "gridwalk": false,
+   "counting": false,
+   "bitops": false,
+   "setops": true
+  },
+  "p": {
+   "arith": 0.1875,
+   "track": 0.0625,
+   "caesar": 0.0,
+   "logic": 0.5,
+   "gridwalk": 0.0,
+   "counting": 0.125,
+   "bitops": 0.0,
+   "setops": 0.1875
+  },
+  "train_use": [
+   "arith"
+  ],
+  "hold_use": [
+   "setops"
+  ]
+ }
+}
