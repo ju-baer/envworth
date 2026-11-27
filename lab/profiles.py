@@ -7,14 +7,14 @@ PROFILES = {
     "pilot": dict(
         name="pilot", gpu="A10G", cap=12.0, main="m05", models={"m05": (_M05, 8)},
         train_envs=["arith", "track", "caesar", "logic", "gridwalk", "counting"], holdout_envs=["bitops", "setops"],
-        warm_steps=25, steps=40, seeds=[0, 1], eval_items=96, n_null=1, sweep=dict(n_items=8, n=2, dmax=8),
-        mix_m=3, mix_steps=60, arms=dict(random=2, category=1, proxy_fl=1, proxy_sum=1, atlas_fl=1, uniform_all=1), arm_seeds=[0],
+        warm_steps=25, steps=70, seeds=[0, 1], eval_items=140, n_null=1, sweep=dict(n_items=8, n=2, dmax=8),
+        mix_m=3, mix_steps=120, arms=dict(random=2, category=1, proxy_fl=1, proxy_sum=1, atlas_fl=1, uniform_all=1), arm_seeds=[0],
         port_envs=[], gsm8k_n=100, max_parallel=6),
     # ~$45-60 if the smoke test confirms speeds; leaves headroom for a 3rd seed.
     "full": dict(
         name="full", gpu="A10G", cap=85.0, main="m05", models={"m05": (_M05, 8), "m15": (_M15, 4)},
         train_envs="all", holdout_envs="all",
-        warm_steps=30, steps=60, seeds=[0, 1], eval_items=160, n_null=2, sweep=dict(n_items=16, n=4, dmax=9),
+        warm_steps=30, steps=100, seeds=[0, 1], eval_items=180, n_null=2, sweep=dict(n_items=16, n=4, dmax=9),
         mix_m=5, mix_steps=120, arms=dict(random=3, category=2, proxy_fl=1, proxy_sum=1, atlas_fl=1, uniform_all=1), arm_seeds=[0, 1],
         port_envs=["arith", "modchain", "track", "perm", "listops", "seqnext", "counting", "logic", "gridwalk", "clock"],
         port_arms=dict(random=2, proxy_fl=1, atlas_fl=1), gsm8k_n=500, max_parallel=8),
